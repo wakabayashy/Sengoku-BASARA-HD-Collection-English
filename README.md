@@ -50,7 +50,7 @@ Useful reports should include:
 
 ## Community
 
-**Discord:** https://discord.gg/qf33SZmpn
+**Discord:** https://discord.gg/BF7cZzXt3U
 
 **GitHub profile:** https://github.com/wakabayashy
 
